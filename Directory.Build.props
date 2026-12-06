@@ -1,18 +1,20 @@
 <Project>
   <PropertyGroup>
-    <Version>2.43.2</Version>
-    <FileVersion>2.43.2</FileVersion>
-    <AssemblyVersion>2.43.2</AssemblyVersion>
-    <Company>Nicke Manarin</Company>
-    <Authors>Nicke Manarin</Authors>
-    <Copyright>Copyright © N-Tech + Nicke Manarin 2026</Copyright>
-    <PackageProjectUrl>https://nicke.tech/screentogif</PackageProjectUrl>
+    <Version>2.50.0</Version>
+    <FileVersion>2.50.0</FileVersion>
+    <AssemblyVersion>2.50.0</AssemblyVersion>
+    <Product>MyScreenToGif</Product>
+    <Company>Martin Harris</Company>
+    <Authors>Martin Harris, Nicke Manarin</Authors>
+    <!--MyScreenToGif is a fork of ScreenToGif, so the original copyright notice is kept, as the Ms-PL requires.-->
+    <Copyright>Copyright © N-Tech + Nicke Manarin 2026. MyScreenToGif changes © Martin Harris 2026</Copyright>
+    <PackageProjectUrl>https://github.com/BlackMael/ScreenToGif</PackageProjectUrl>
     <PackageReadmeFile>Readme.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/BlackMael/ScreenToGif</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>gif; recorder; editor; screen-recorder; gif-editor</PackageTags>
     <PackageLicenseExpression>MS-PL</PackageLicenseExpression>
-    <Description>Screen, webcam and sketchboard recorder, with integrated editor!</Description>
+    <Description>MyScreenToGif, a personal fork of ScreenToGif. Screen, webcam and sketchboard recorder, with integrated editor!</Description>
     <CETCompat>false</CETCompat>
   </PropertyGroup>
 </Project>

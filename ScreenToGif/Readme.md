@@ -1,5 +1,5 @@
-# ScreenToGif  
+# MyScreenToGif
 
-This is the current project of ScreenToGif.  
+A personal fork of [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) by Nicke Manarin, maintained by Martin Harris for personal use.
 
-_VS 2022 and .NET 9 or newer required._
+_.NET 10 SDK or newer required (see global.json). Visual Studio 2026 or VS Code._

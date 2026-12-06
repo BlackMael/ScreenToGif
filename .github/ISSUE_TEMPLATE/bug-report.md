@@ -3,7 +3,7 @@ name: Bug Report
 about: Create a report to help us improve
 title: "[Bug] Title"
 labels: "\U0001F537 Bug \U0001F41B, ⬜ Pending"
-assignees: NickeManarin
+assignees: BlackMael
 
 ---
 

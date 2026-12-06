@@ -1,133 +1,81 @@
 <p align="center">
-  <a href="https://github.com/NickeManarin/ScreenToGif" target="_blank">
-    <img align="center" alt="screen recorder" src="https://nickemanarin.github.io/ScreenToGif-Website/logos/ms-icon-144x144.png" />
-  </a>
+  <img align="center" alt="MyScreenToGif logo" src="Assets/logo.png" width="144" />
 </p>
+
+<h1 align="center">MyScreenToGif 🎬</h1>
 
 <p align="center">
-  <a href="https://github.com/NickeManarin/ScreenToGif/stargazers" target="_blank">
-    <img alt="GitHub stars" src="https://img.shields.io/github/stars/NickeManarin/ScreenToGif.svg" />
-  </a>
-
-  <a href="https://github.com/NickeManarin/ScreenToGif/releases" target="_blank">
-    <img alt="All releases" src="https://img.shields.io/github/downloads/NickeManarin/ScreenToGif/total.svg" />
-  </a>
-
-  <a href="https://chocolatey.org/packages/screentogif" target="_blank">
-    <img alt="All Chocolatey releases" src="https://img.shields.io/chocolatey/dt/screentogif.svg" />
-  </a>
+  A personal fork of <a href="https://github.com/NickeManarin/ScreenToGif">ScreenToGif</a> by Nicke Manarin, maintained by Martin Harris.
 </p>
 
-<h1 align="center">
-  ScreenToGif 🎬
-  <a href="http://www.screentogif.com/" target="_blank">screentogif.com</a>
-</h1>
-
-<p align="center">This tool allows you to record a selected area of your <strong>screen</strong>, live feed from your <strong>webcam</strong> or live drawings from a <strong>sketchboard</strong>. Afterward, you can edit and save the animation as a gif, apng, video, psd or png image.</p>
+<p align="center">Record a selected area of your <strong>screen</strong>, live feed from your <strong>webcam</strong> or live drawings from a <strong>sketchboard</strong>. Afterward, edit and save the animation as a gif, apng, webp, avif, video, psd or png image.</p>
 
 <p align="center">
-  <a href="https://github.com/NickeManarin/ScreenToGif/releases" target="_blank">
-    <img align="center" alt="download" src="https://nickemanarin.github.io/ScreenToGif-Website/wiki/download-now.png"/>
-  </a>
+  ⚠️ Requires the <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">.NET 10 Desktop Runtime</a> (or above). ⚠️
 </p>
 
-<p align="center">
-  <a href="https://www.microsoft.com/en-us/p/screentogif/9n3sqk8pds8g" target="_blank">
-    <img align="center" alt="download Microsoft Store" src="https://nickemanarin.github.io/ScreenToGif-Website/wiki/download-store.png"/>
-  </a>
+## About this fork
 
-  <a href="https://chocolatey.org/packages/screentogif" target="_blank">
-    <img align="center" alt="Download from Chocolatey" src="https://nickemanarin.github.io/ScreenToGif-Website/wiki/download-chocolatey.png"/>
-  </a>
-</p>
+> **This fork is purely for my own personal use.** It isn't distributed, supported or intended as a replacement for ScreenToGif. It's public only because it's a GitHub fork. Changes are made to suit my own needs and may never go back to the original project.
 
-<p align="center">
-  <g-emoji ios-version="6.0" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/26a0.png" alias="warning">⚠️</g-emoji>
-  Attention, it requires <a href="https://dotnet.microsoft.com/en-us/download/dotnet/9.0/runtime">.NET 9 Desktop Runtime</a> (or above). 
-  <g-emoji ios-version="6.0" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/26a0.png" alias="warning">⚠️</g-emoji>
-</p>
+MyScreenToGif is based on ScreenToGif 2.43.2. All credit for the app goes to Nicke Manarin and the ScreenToGif contributors. Please don't report problems with this fork to the original project; open an issue [here](https://github.com/BlackMael/ScreenToGif/issues) instead.
 
-<p align="center">
-  <a href="https://github.com/NickeManarin/ScreenToGif/releases/latest" target="_blank">
-    <img alt="Latest GitHub release" src="https://img.shields.io/github/release/nickemanarin/screentogif.svg" />
-  </a>
+If you just want ScreenToGif, use the [original project](https://github.com/NickeManarin/ScreenToGif) and its [releases](https://github.com/NickeManarin/ScreenToGif/releases).
 
-  <a href="https://chocolatey.org/packages/screentogif" target="_blank">
-    <img alt="Latest Chocolatey release" src="https://img.shields.io/chocolatey/v/screentogif.svg" />
-  </a>
+### What's different from ScreenToGif
 
-  <a href="https://github.com/NickeManarin/ScreenToGif/wiki/Help" target="_blank">
-    <img alt="Documentation WIP" src="https://img.shields.io/badge/Docs-WIP-red.svg" />
-  </a>
+**Platform and dependencies**
 
-  <a href="https://github.com/NickeManarin/ScreenToGif/issues" target="_blank">
-    <img alt="Issues" src="https://img.shields.io/github/issues/NickeManarin/ScreenToGif.svg" />
-  </a>
+* Targets .NET 10 LTS (upstream targets .NET 9). The SDK is pinned in `global.json`.
+* DirectX (Desktop Duplication) capture uses [Vortice](https://github.com/amerkoleci/Vortice.Windows) instead of the unmaintained SharpDX.
+* NuGet packages are updated, including SharpCompress 0.50.12 for security advisory GHSA-6c8g-7p36-r338.
 
-  <a style="text-decoration:none" href="https://discord.gg/XgEqDHX">
-    <img src="https://img.shields.io/discord/318260719680356352.svg" alt="Discord" />
-  </a>
-</p>
-	
-<h2>Would you like to help the project?</h2>
+**Fixes**
 
- * PayPal donation: [![PayPal page](https://img.shields.io/badge/donate-Paypal-fd8200.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=JCY2BGLULSWVJ&lc=US&item_name=ScreenToGif&item_number=screentogif&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
- * Patreon subscription: [![Patreon subscription](https://img.shields.io/badge/subscribe-Patreon-orange.svg)](https://www.patreon.com/nicke)
- * Ko-fi donation: [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B7Y5Z9)
- * Flattr subscription: https://flattr.com/@NickeManarin/domain/screentogif.com 
- * Steam wishlist: [![Steam wishlist](https://img.shields.io/badge/donate-Steam-171a21.svg)](http://steamcommunity.com/id/nickesm/wishlist)
- * GOG Galaxy wishlist: https://www.gog.com/u/Nickesm/wishlist
- * Amazon wishlist: https://www.amazon.com/hz/wishlist/ls/2S54SRWY2K8KF?ref_=wl_share
- * Feedback (reporting bugs, ideas, etc) [![Author's Twitter](https://img.shields.io/badge/Twitter-%40NickeManarin-blue.svg)](https://twitter.com/NickeManarin)
- * [Anyone can still contribute to the localization of the app/website/installer](https://github.com/NickeManarin/ScreenToGif/blob/master/LOCALIZATION.md)
- * Create a review. :)
+* H.264 and HEVC NVENC exports no longer fail with "Using global_quality with nvenc is not supported".
+* WebP and AVIF exports work with FFmpeg 6 and later. `-vsync` in custom FFmpeg arguments is converted to `-fps_mode` for those versions.
+* APNG, WebP and AVIF exports no longer get an extra copy of the last frame.
+* Canceling a video import no longer crashes the app.
+* The Statistics panel no longer shows a misleading unit for the duration.
 
+**Branding and hidden features**
 
-<h2>Please, avoid selling this app as yours</h2>
-I don't care if you copy the source code to use in your project, but please avoid simply changing the name and selling as your work. 
-That's not why I'm sharing the source code, at all.
+* The app shows the MyScreenToGif name and logo in window titles, dialogs, the tray icon and the About page. The executable and the settings and temporary folders keep the "ScreenToGif" name, so existing settings keep working.
+* The update check is off and its options are hidden, because it would install upstream releases over this fork.
+* Feedback is off: the Feedback menu item, the Editor's feedback button and the Send buttons in error dialogs are hidden, because they email the original author.
+* The Donate and Language pages are hidden from Options.
+* Translation updates are downloaded from this fork's repository.
 
-<h2>Screenshots</h2>
+These switches live in [`ScreenToGif.Util/Fork.cs`](ScreenToGif.Util/Fork.cs), so changes from upstream can be merged with few conflicts.
 
-<p align="center">
- <img align="center" alt="start up" src="https://nickemanarin.github.io/ScreenToGif-Website/media/Recorder.png" />
-</p>
+## Download
 
-<p align="center">
- <img align="center" alt="start up" src="https://nickemanarin.github.io/ScreenToGif-Website/media/Startup.png" />
-</p>
+This fork doesn't publish releases yet. Build it from source as described below.
 
-<p align="center">
-  <img align="center" alt="editor" src="https://nickemanarin.github.io/ScreenToGif-Website/media/Editor.gif" />
-</p>
+## Building
 
-<p align="center">
-  <img align="center" alt="option" src="https://nickemanarin.github.io/ScreenToGif-Website/media/Options.gif" />
-</p>
+You need Windows and the [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) 10.0.404 or a later .NET 10 feature band (see `global.json`).
 
-<p align="center">
-  <img align="center" alt="keystrokes" src="https://nickemanarin.github.io/ScreenToGif-Website/media/Keys.gif" />
-</p>
+```
+dotnet build GifRecorder.sln -c Release
+```
 
-<h2>Mentions</h2>
+The app is built to `ScreenToGif/bin/Release/net10.0-windows7.0/ScreenToGif.exe`.
 
-<table>
-	<tr>
-		<th>Website</th>
-	</tr>
-	<tr>
-		<td><a href="https://www.chip.de/downloads/Screen-To-Gif_65993193.html">Chip</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Others/Screen-to-Gif.shtml">Softpedia</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://www.portablefreeware.com/index.php?id=2895">PortableFreeware</a></td>
-	</tr>
-</table>
+* **Visual Studio:** open `GifRecorder.sln` and run the `ScreenToGif` project. XAML views get a light background in the designer, so labels stay readable with dark themes.
+* **VS Code:** press F5. `.vscode/launch.json` builds the project in Debug and starts it under the .NET debugger (requires the C# extension).
+* **Publishing:** profiles for x86, x64 and ARM64 (framework-dependent, light and self-contained) are in `ScreenToGif/Properties/PublishProfiles`.
 
-<h2>The creator also distributes this app via these websites</h2>
+FFmpeg and Gifski are optional and are downloaded from **Options › Extras**.
 
-* [Chocolatey](https://chocolatey.org/packages/screentogif)
-* [FOSSHUB](https://www.fosshub.com/ScreenToGif.html)
-* [Microsoft Store](https://www.microsoft.com/en-us/p/screentogif/9n3sqk8pds8g)
+## Keeping up with upstream
+
+```
+git remote add upstream https://github.com/NickeManarin/ScreenToGif.git
+git fetch upstream
+git merge upstream/master
+```
+
+## License
+
+Licensed under the [Microsoft Public License (Ms-PL)](LICENSE.txt), the same license as ScreenToGif.

@@ -1,4 +1,7 @@
 # Localization
+
+> **MyScreenToGif note:** the translations come from the original ScreenToGif project, and the maintainers below are that project's translators. Please send translation work to the [original project](https://github.com/NickeManarin/ScreenToGif). MyScreenToGif downloads translation updates from [this fork](https://github.com/BlackMael/ScreenToGif/tree/master/ScreenToGif/Resources/Localization), which picks them up when it merges from upstream. Strings added only in this fork (such as the About page's fork details) are kept here.
+
 ScreenToGif's base language is [English](https://github.com/NickeManarin/ScreenToGif/blob/master/ScreenToGif/Resources/Localization/StringResources.en.xaml).<br/>
 
 The typical workflow for translation work comprises three key stages: translating, testing, and submission. To contribute to the translation of ScreenToGif, it is advisable to first review the guidelines provided in the wiki:

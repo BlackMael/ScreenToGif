@@ -3,7 +3,7 @@ name: Feature Request
 about: Suggest an idea for this project
 title: "[Feature Request] Title"
 labels: "\U0001F537Enhancement, ⬜ Pending"
-assignees: NickeManarin
+assignees: BlackMael
 
 ---
 
