@@ -2,6 +2,7 @@
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:c="clr-namespace:ScreenToGif.Controls"
+      xmlns:cp="clr-namespace:ScreenToGif.Capture"
       xmlns:t="clr-namespace:ScreenToGif.Util.Settings;assembly=ScreenToGif.Util"
       xmlns:e="clr-namespace:ScreenToGif.Domain.Enums;assembly=ScreenToGif.Domain"
       xmlns:g="clr-namespace:ScreenToGif.Util.Converters;assembly=ScreenToGif.Util"
@@ -188,6 +189,10 @@
                                                    IsChecked="{Binding Path=UseMemoryCache, Mode=TwoWay}" ToolTip="{DynamicResource S.Options.Recorder.Cache.Info}"/>
                         </Grid>
                     </WrapPanel>
+
+                    <c:ExtendedCheckBox Text="{DynamicResource S.Options.Recorder.GraphicsCapture}" Info="{DynamicResource S.Options.Recorder.GraphicsCapture.Info}" Margin="5,3" VerticalAlignment="Top"
+                                        IsChecked="{Binding Path=UseGraphicsCapture, Mode=TwoWay}" IsEnabled="{x:Static cp:GraphicsCaptureHelper.IsSupported}"
+                                        Visibility="{Binding Path=UseDesktopDuplication, Mode=OneWay, Converter={StaticResource Bool2Visibility}}"/>
 
                     <WrapPanel Margin="0,0,5,5" Visibility="{Binding Path=UseMemoryCache, Mode=OneWay, Converter={StaticResource Bool2Visibility}}">
                         <TextBlock Text="{DynamicResource S.Options.Recorder.Compression}" Foreground="{DynamicResource Element.Foreground.Medium}" Padding="5,0" VerticalAlignment="Center"/>

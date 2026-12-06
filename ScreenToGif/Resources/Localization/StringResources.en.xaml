@@ -319,6 +319,8 @@
     <s:String x:Key="S.Options.Recorder.Mode">Capture mode</s:String>
     <s:String x:Key="S.Options.Recorder.Bitblt.Info">Use the older capture method, which is slower and may not work capturing games,&#10;but requires no additional plug-ins.</s:String>
     <s:String x:Key="S.Options.Recorder.DirectX.Info">Use the Desktop Duplication API capture method, which is faster and&#10;is able to capture fullscreen games, but requires Windows 8 or newer.</s:String>
+    <s:String x:Key="S.Options.Recorder.GraphicsCapture">Use Windows Graphics Capture.</s:String>
+    <s:String x:Key="S.Options.Recorder.GraphicsCapture.Info">(Uses the newer capture method of Windows 10 version 2004 or newer, which also works with laptops that have two graphics cards. Windows 10 shows a yellow border around the captured screen)</s:String>
     <s:String x:Key="S.Options.Recorder.File">Save to&#10;file</s:String>
     <s:String x:Key="S.Options.Recorder.File.Info">Each frame captured will be saved directly as an image on disk.</s:String>
     <s:String x:Key="S.Options.Recorder.Cache">Memory&#10;cache</s:String>

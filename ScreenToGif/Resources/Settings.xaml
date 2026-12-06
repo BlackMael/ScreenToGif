@@ -92,6 +92,7 @@
     <s:Boolean x:Key="FixedFrameRate">False</s:Boolean>
     <s:Boolean x:Key="OnlyCaptureChanges">False</s:Boolean>
     <s:Boolean x:Key="UseDesktopDuplication">False</s:Boolean>
+    <s:Boolean x:Key="UseGraphicsCapture">False</s:Boolean>
     <s:Boolean x:Key="UseMemoryCache">False</s:Boolean>
     <i:CompressionLevel x:Key="CaptureCompression">Optimal</i:CompressionLevel>
     <s:Int32 x:Key="MemoryCacheSize">250</s:Int32>

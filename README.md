@@ -29,6 +29,13 @@ If you just want ScreenToGif, use the [original project](https://github.com/Nick
 * Targets .NET 10 LTS (upstream targets .NET 9). The SDK is pinned in `global.json`.
 * DirectX (Desktop Duplication) capture uses [Vortice](https://github.com/amerkoleci/Vortice.Windows) instead of the unmaintained SharpDX.
 * NuGet packages are updated, including SharpCompress 0.50.12 for security advisory GHSA-6c8g-7p36-r338.
+* The app targets the Windows 10 SDK (`net10.0-windows10.0.26100.0`) so it can use Windows Runtime APIs. This adds about 25 MB of Windows SDK libraries to the app.
+
+**New features**
+
+* **Windows Graphics Capture:** with DirectX selected in **Options › Recorder › Capture mode**, tick **Use Windows Graphics Capture** to record with the newer capture API of Windows 10 version 2004 or newer, instead of Desktop Duplication. It also works on laptops with two graphics cards, where Desktop Duplication often fails. Windows 10 shows a yellow border around the captured screen; Windows 11 doesn't.
+  * **Only capture when something changes** works with it too. Windows 11 version 24H2 or newer reports the changed areas of each frame; older versions compare the pixels of the capture region with the previous frame instead.
+  * Saving to files and to the memory cache are both supported.
 
 **Fixes**
 
@@ -60,7 +67,7 @@ You need Windows and the [.NET 10 SDK](https://dotnet.microsoft.com/en-us/downlo
 dotnet build GifRecorder.sln -c Release
 ```
 
-The app is built to `ScreenToGif/bin/Release/net10.0-windows7.0/ScreenToGif.exe`.
+The app is built to `ScreenToGif/bin/Release/net10.0-windows10.0.26100.0/ScreenToGif.exe`.
 
 * **Visual Studio:** open `GifRecorder.sln` and run the `ScreenToGif` project. XAML views get a light background in the designer, so labels stay readable with dark themes.
 * **VS Code:** press F5. `.vscode/launch.json` builds the project in Debug and starts it under the .NET debugger (requires the C# extension).

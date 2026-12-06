@@ -110,6 +110,10 @@ public class BaseScreenRecorder : BaseRecorder
 
     internal ICapture GetDirectCapture()
     {
+        //Falls back to the Desktop Duplication API when Windows.Graphics.Capture is not available.
+        if (UserSettings.All.UseGraphicsCapture && GraphicsCaptureHelper.IsSupported)
+            return new GraphicsCapture(UserSettings.All.OnlyCaptureChanges, UserSettings.All.UseMemoryCache);
+
         if (UserSettings.All.OnlyCaptureChanges)
             return UserSettings.All.UseMemoryCache ? (ICapture)new DirectChangedCachedCapture() : new DirectChangedImageCapture();
 

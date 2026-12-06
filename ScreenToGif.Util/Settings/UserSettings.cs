@@ -993,6 +993,15 @@ public class UserSettings : INotifyPropertyChanged
         set => SetValue(value);
     }
 
+    /// <summary>
+    /// MyScreenToGif: when DirectX is the capture mode, capture with Windows.Graphics.Capture instead of the Desktop Duplication API.
+    /// </summary>
+    public bool UseGraphicsCapture
+    {
+        get => (bool)GetValue();
+        set => SetValue(value);
+    }
+
     public bool UseMemoryCache
     {
         get => (bool)GetValue();
