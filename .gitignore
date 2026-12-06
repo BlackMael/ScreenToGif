@@ -4,6 +4,7 @@
 
 /GifRecorder.v12.suo
 /.vs
+/.cr
 /GifRecorder
 /GifRecorder.v12-Notebook-Nicke.suo
 /GifRecorder.suo
@@ -18,3 +19,5 @@ obj
 bin
 /log.txt
 *.user
+
+ScreenToGif/Logs/
